@@ -1,0 +1,176 @@
+/* Desktop & Mobile Navigation Header */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  background-color: var(--color-bg-surface);
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  min-height: var(--header-height);
+}
+
+.site-header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: var(--touch-min);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text-brand);
+  flex-shrink: 0;
+}
+
+.site-header__brand--judoby {
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  color: var(--color-text-judoby-gold);
+}
+
+.site-header__logo-mark {
+  width: 26px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.site-header__nav {
+  display: none;
+}
+
+.site-header__actions {
+  display: none;
+}
+
+.site-header__lang {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-size: var(--text-caption-size);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.site-header__lang-item {
+  padding: var(--space-4);
+  transition: color var(--transition-fast);
+}
+
+.site-header__lang-item--active {
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.site-header__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--touch-min);
+  height: var(--touch-min);
+  background: transparent;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-primary);
+}
+
+.site-header__drawer {
+  display: none;
+  border-top: 1px solid var(--color-border-default);
+  background-color: var(--color-bg-surface);
+  padding: var(--space-16) 0 var(--space-24);
+}
+
+.site-header__drawer.is-open {
+  display: block;
+}
+
+.site-header__mobile-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-16);
+}
+
+.site-header__mobile-link {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch-min);
+  padding: var(--space-8) var(--space-12);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-body-size);
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.site-header__mobile-link--active {
+  background-color: var(--color-bg-tint-green);
+  color: var(--color-text-brand);
+  font-weight: 700;
+}
+
+[data-theme="judoby"] .site-header__mobile-link--active {
+  background-color: var(--color-bg-judoby-surface);
+  color: var(--color-text-judoby-gold);
+}
+
+.site-header__mobile-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--color-border-default);
+}
+
+@media (min-width: 1024px) {
+  .site-header__inner {
+    min-height: 80px;
+  }
+
+  .site-header__nav {
+    display: block;
+  }
+
+  .site-header__list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-32);
+  }
+
+  .site-header__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--touch-min);
+    font-size: var(--text-ui-size);
+    font-weight: 500;
+    color: var(--color-text-primary);
+    transition: color var(--transition-fast);
+  }
+
+  .site-header__link:hover {
+    color: var(--color-text-brand);
+  }
+
+  .site-header__link--active {
+    font-weight: 700;
+    color: var(--color-text-brand);
+  }
+
+  .site-header__actions {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-20);
+  }
+
+  .site-header__toggle,
+  .site-header__drawer.is-open {
+    display: none;
+  }
+}

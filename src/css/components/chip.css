@@ -1,0 +1,73 @@
+/* Filter Pills / Chips matching Figma UI / Filter Pill */
+
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.chip-group__label {
+  font-size: var(--text-small-size);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  margin-right: var(--space-4);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch-min);
+  padding: var(--space-8) var(--space-16);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-full);
+  background-color: var(--color-bg-surface);
+  font-size: var(--text-small-size);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.chip:hover {
+  border-color: var(--color-border-brand);
+  color: var(--color-text-brand);
+}
+
+.chip--active,
+.chip[aria-pressed="true"] {
+  background-color: var(--color-bg-brand);
+  border-color: var(--color-bg-brand);
+  color: var(--color-text-inverse);
+  font-weight: 600;
+}
+
+.chip--active:hover,
+.chip[aria-pressed="true"]:hover {
+  background-color: var(--color-bg-brand-hover);
+  color: var(--color-text-inverse);
+}
+
+/* Static display tags (Story Chapter 2 & 3) */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8) var(--space-16);
+  border-radius: var(--radius-full);
+  font-size: var(--text-small-size);
+  font-weight: 500;
+  border: 1px solid var(--color-border-default);
+  background-color: var(--color-bg-surface);
+  color: var(--color-text-primary);
+}
+
+.tag--brand {
+  border-color: transparent;
+  background-color: var(--color-bg-brand);
+  color: var(--color-text-inverse);
+  font-weight: 600;
+}

@@ -1,0 +1,50 @@
+/* Confirmation Toast (Slide 24) */
+
+.toast {
+  display: none;
+  align-items: flex-start;
+  gap: var(--space-12);
+  padding: var(--space-20) var(--space-24);
+  background-color: var(--color-bg-brand-dark);
+  color: var(--color-text-inverse);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-toast);
+}
+
+.toast--visible {
+  display: flex;
+}
+
+.toast--floating {
+  position: fixed;
+  right: var(--space-16);
+  bottom: calc(var(--mobile-bar-height) + var(--space-16));
+  z-index: var(--z-toast);
+  max-width: 420px;
+}
+
+@media (min-width: 768px) {
+  .toast--floating {
+    right: var(--space-32);
+    bottom: var(--space-32);
+  }
+}
+
+.toast__icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.toast__title {
+  font-size: var(--text-ui-size);
+  font-weight: 700;
+  color: var(--color-text-inverse);
+}
+
+.toast__body {
+  font-size: var(--text-small-size);
+  color: rgb(255 255 255 / 88%);
+  margin-top: var(--space-4);
+}

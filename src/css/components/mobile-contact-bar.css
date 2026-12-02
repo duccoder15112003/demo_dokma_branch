@@ -1,0 +1,43 @@
+/* Fixed Bottom Contact Bar for Mobile (PDF Slide 25: Zalo, Gọi, Liên hệ) */
+
+.mobile-contact-bar {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: var(--z-mobile-bar);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  min-height: var(--mobile-bar-height);
+  background-color: var(--color-bg-brand-dark);
+  color: var(--color-text-inverse);
+  border-top: 1px solid rgb(255 255 255 / 14%);
+}
+
+.mobile-contact-bar__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  min-height: var(--touch-min);
+  padding: var(--space-8) var(--space-4);
+  font-size: var(--text-caption-size);
+  font-weight: 600;
+  color: var(--color-text-inverse);
+}
+
+.mobile-contact-bar__item:not(:last-child) {
+  border-right: 1px solid rgb(255 255 255 / 14%);
+}
+
+.mobile-contact-bar__icon {
+  width: 20px;
+  height: 20px;
+}
+
+@media (min-width: 768px) {
+  .mobile-contact-bar {
+    display: none;
+  }
+}

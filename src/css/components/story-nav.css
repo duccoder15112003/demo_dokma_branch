@@ -1,0 +1,107 @@
+/* Breadcrumb, Chapter Pager, and Story Bottom Bar */
+
+.story-subbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+  margin-bottom: var(--space-24);
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+  font-size: var(--text-small-size);
+  color: var(--color-text-secondary);
+}
+
+.breadcrumb__link {
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb__link:hover {
+  color: var(--color-text-brand);
+}
+
+.breadcrumb__current {
+  font-weight: 600;
+  color: var(--color-text-brand);
+}
+
+.story-pager {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.story-pager__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-ui-size);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition:
+    color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.story-pager__link:hover {
+  color: var(--color-text-brand);
+  background-color: var(--color-bg-tint-green);
+}
+
+.story-pager__link--active {
+  font-weight: 700;
+  color: var(--color-text-brand);
+}
+
+.story-bottom-nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  margin-top: var(--space-48);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--color-border-default);
+}
+
+@media (min-width: 768px) {
+  .story-bottom-nav {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.story-bottom-nav__prev,
+.story-bottom-nav__next {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
+  font-size: var(--text-ui-size);
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.story-bottom-nav__prev {
+  color: var(--color-text-secondary);
+}
+
+.story-bottom-nav__prev:hover {
+  color: var(--color-text-primary);
+}
+
+.story-bottom-nav__next {
+  color: var(--color-text-brand);
+}
+
+.story-bottom-nav__next:hover {
+  color: var(--color-bg-brand-hover);
+}

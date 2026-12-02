@@ -1,0 +1,131 @@
+/*
+ * Design tokens exported from Figma file qDiYGWeISJGnFf7fL6OtpA
+ * Collections: Primitives, Semantic, Metrics + Text & Effect Styles.
+ */
+
+:root {
+  /* Primitives */
+  --primitive-green-600: #0d6e3b;
+  --primitive-green-700: #0a5a30;
+  --primitive-green-800: #0b4b29;
+  --primitive-green-100: #e7f1ea;
+  --primitive-green-200: #c7dacb;
+  --primitive-cream-50: #f6f2ea;
+  --primitive-cream-100: #eae2d3;
+  --primitive-sand-200: #dfcbb0;
+  --primitive-peach-200: #e8cbc0;
+  --primitive-orange-600: #a6480c;
+  --primitive-neutral-0: #fff;
+  --primitive-neutral-50: #f9f9f8;
+  --primitive-neutral-200: #e3e5e4;
+  --primitive-neutral-500: #595e5b;
+  --primitive-neutral-900: #1e2220;
+  --primitive-judoby-bg: #1b1b19;
+  --primitive-judoby-surface: #262624;
+  --primitive-judoby-border: #3a3a36;
+  --primitive-judoby-gold: #d6c29c;
+  --primitive-judoby-muted: #b5b1a8;
+  --primitive-error-600: #b91c1c;
+
+  /* Semantic Colors (Default Dokma Light Theme) */
+  --color-bg-canvas: var(--primitive-cream-50);
+  --color-bg-surface: var(--primitive-neutral-0);
+  --color-bg-subtle: var(--primitive-neutral-50);
+  --color-bg-tint-green: var(--primitive-green-100);
+  --color-bg-brand: var(--primitive-green-600);
+  --color-bg-brand-hover: var(--primitive-green-700);
+  --color-bg-brand-dark: var(--primitive-green-800);
+  --color-bg-judoby: var(--primitive-judoby-bg);
+  --color-bg-judoby-surface: var(--primitive-judoby-surface);
+  --color-placeholder-sand: var(--primitive-sand-200);
+  --color-placeholder-mint: var(--primitive-green-200);
+  --color-placeholder-peach: var(--primitive-peach-200);
+  --color-text-primary: var(--primitive-neutral-900);
+  --color-text-secondary: var(--primitive-neutral-500);
+  --color-text-brand: var(--primitive-green-600);
+  --color-text-inverse: var(--primitive-neutral-0);
+  --color-text-temp-orange: var(--primitive-orange-600);
+  --color-text-judoby-gold: var(--primitive-judoby-gold);
+  --color-text-judoby-muted: var(--primitive-judoby-muted);
+  --color-text-error: var(--primitive-error-600);
+  --color-border-default: var(--primitive-neutral-200);
+  --color-border-brand: var(--primitive-green-600);
+  --color-border-warm: var(--primitive-cream-100);
+  --color-border-judoby: var(--primitive-judoby-border);
+
+  /* Typography */
+  --font-family-base:
+    "Be Vietnam Pro", "Noto Sans Thai", "Sarabun", system-ui, -apple-system, sans-serif;
+  --text-hero-size: clamp(2rem, 4vw, 3.25rem);
+  --text-hero-lh: 1.15;
+  --text-judoby-size: clamp(2.125rem, 3.6vw, 3rem);
+  --text-h1-size: clamp(1.625rem, 2.8vw, 2.25rem);
+  --text-h1-lh: 1.22;
+  --text-h2-size: clamp(1.375rem, 2.2vw, 1.75rem);
+  --text-h2-lh: 1.28;
+  --text-h3-size: 1.25rem;
+  --text-h3-lh: 1.4;
+  --text-stat-size: clamp(1.5rem, 2.5vw, 2rem);
+  --text-stat-lh: 1.2;
+  --text-lead-size: 1.125rem;
+  --text-lead-lh: 1.56;
+  --text-body-size: 0.9375rem;
+  --text-body-lh: 1.6;
+  --text-small-size: 0.875rem;
+  --text-small-lh: 1.5;
+  --text-ui-size: 0.875rem;
+  --text-caption-size: 0.75rem;
+  --text-eyebrow-size: 0.75rem;
+
+  /* Spacing Scale (Metrics collection) */
+  --space-4: 0.25rem;
+  --space-8: 0.5rem;
+  --space-12: 0.75rem;
+  --space-16: 1rem;
+  --space-20: 1.25rem;
+  --space-24: 1.5rem;
+  --space-32: 2rem;
+  --space-48: 3rem;
+  --space-64: 4rem;
+  --space-80: 5rem;
+
+  /* Radii (Metrics collection) */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* Shadows (Effect Styles) */
+  --shadow-card: 0 8px 24px rgb(20 26 23 / 6%);
+  --shadow-toast: 0 12px 32px rgb(10 64 36 / 22%);
+
+  /* Layout & Touch Targets */
+  --container-max: 1280px;
+  --header-height: 72px;
+  --mobile-bar-height: 64px;
+  --touch-min: 44px;
+
+  /* Motion */
+  --transition-fast: 180ms ease;
+  --transition-base: 240ms ease;
+
+  /* Z-index Layers */
+  --z-header: 40;
+  --z-mobile-bar: 45;
+  --z-drawer: 50;
+  --z-toast: 60;
+  --z-modal: 70;
+}
+
+/* Judoby Luxury Sub-brand Theme Override */
+[data-theme="judoby"] {
+  --color-bg-surface: var(--primitive-judoby-bg);
+  --color-bg-subtle: var(--primitive-judoby-surface);
+  --color-bg-canvas: var(--primitive-judoby-surface);
+  --color-text-primary: var(--primitive-neutral-0);
+  --color-text-secondary: var(--primitive-judoby-muted);
+  --color-text-brand: var(--primitive-judoby-gold);
+  --color-border-default: var(--primitive-judoby-border);
+  --color-border-warm: var(--primitive-judoby-border);
+}

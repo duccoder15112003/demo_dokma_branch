@@ -1,0 +1,822 @@
+{
+  "locale": "vi",
+  "baseUrl": "https://dokma.vn",
+  "site": {
+    "name": "Dokma",
+    "brandTagline": "DOKMA – CHÀO BÉ YÊU",
+    "skipToContent": "Bỏ qua đến nội dung chính",
+    "navLabel": "Điều hướng chính",
+    "mobileNavLabel": "Điều hướng trên điện thoại",
+    "langSwitcherLabel": "Chọn ngôn ngữ",
+    "langComingSoon": "Sắp ra mắt",
+    "menuToggleLabel": "Mở hoặc đóng danh mục",
+    "contactLabel": "Liên hệ",
+    "contactHref": "/lien-he/",
+    "ctaAriaLabel": "Lời mời liên hệ với Dokma",
+    "ctaButtonLabel": "Liên hệ với Dokma",
+    "footerCopyright": "© Dokma · Thương hiệu mẹ và bé Việt Nam",
+    "footerNavLabel": "Liên kết chân trang",
+    "mobileBarLabel": "Thanh liên hệ nhanh",
+    "mobileBarZalo": "Zalo",
+    "mobileBarCall": "Gọi",
+    "mobileBarContact": "Liên hệ",
+    "zaloHref": "/lien-he/#kenh-lien-he",
+    "phoneHref": "/lien-he/#van-phong"
+  },
+  "nav": [
+    { "key": "story", "label": "Câu chuyện", "href": "/cau-chuyen/" },
+    { "key": "products", "label": "Sản phẩm", "href": "/san-pham/" },
+    { "key": "collections", "label": "Bộ sưu tập", "href": "/bo-suu-tap/" },
+    { "key": "judoby", "label": "Judoby", "href": "/judoby/" },
+    { "key": "certifications", "label": "Chứng nhận", "href": "/chung-nhan/" },
+    { "key": "news", "label": "Tin tức", "href": "/tin-tuc/" }
+  ],
+  "home": {
+    "metaTitle": "Dokma — Chất lượng tạo dựng niềm tin | Thương hiệu mẹ và bé Việt Nam",
+    "metaDescription": "Thương hiệu mẹ và bé Việt Nam, lấy chất lượng làm nền tảng và sự tin cậy làm giá trị lâu dài.",
+    "hero": {
+      "eyebrow": "DOKMA – CHÀO BÉ YÊU",
+      "title": "Chất lượng tạo dựng niềm tin",
+      "description": "Thương hiệu mẹ và bé Việt Nam, lấy chất lượng làm nền tảng và sự tin cậy làm giá trị lâu dài.",
+      "primaryCta": { "label": "Câu chuyện Dokma", "href": "/cau-chuyen/" },
+      "secondaryCta": { "label": "Xem sản phẩm", "href": "/san-pham/" },
+      "mediaAriaLabel": "Ảnh thật của Dokma: mẹ và bé, tông sáng, tự nhiên, ấm áp"
+    },
+    "stats": [
+      { "value": "10+ năm", "label": "trong ngành mẹ và bé" },
+      { "value": "3 ngành hàng", "label": "thời trang bé, đồ lót, phụ kiện" },
+      { "value": "Đông Nam Á", "label": "thị trường đã có mặt" }
+    ],
+    "certificationBox": {
+      "title": "Chứng nhận quốc tế",
+      "linkLabel": "Xem chứng nhận →",
+      "href": "/chung-nhan/"
+    },
+    "products": {
+      "heading": "Sản phẩm của Dokma",
+      "items": [
+        { "title": "Thời trang bé", "tone": "mint", "href": "/san-pham/thoi-trang-be/" },
+        { "title": "Đồ lót mẹ & bé", "tone": "peach", "href": "/san-pham/" },
+        { "title": "Phụ kiện", "tone": "sand", "href": "/san-pham/" }
+      ]
+    },
+    "collection": {
+      "eyebrow": "BỘ SƯU TẬP MỚI",
+      "title": "[Tên bộ sưu tập]",
+      "ctaLabel": "Xem bộ sưu tập",
+      "href": "/bo-suu-tap/",
+      "tone": "peach"
+    },
+    "judoby": {
+      "wordmark": "JUDOBY",
+      "subtitle": "Dòng sản phẩm cao cấp của Dokma",
+      "ctaLabel": "Khám phá Judoby",
+      "href": "/judoby/"
+    },
+    "coreValues": ["Tận tâm", "Chất lượng", "Uy tín", "Đổi mới", "Bền vững"]
+  },
+  "story": {
+    "chapterPager": [
+      { "num": "01", "href": "/cau-chuyen/", "label": "Chương 01" },
+      { "num": "02", "href": "/cau-chuyen/chuong-2-kien-tri/", "label": "Chương 02" },
+      { "num": "03", "href": "/cau-chuyen/chuong-3-cam-ket-chat-luong/", "label": "Chương 03" },
+      { "num": "04", "href": "/cau-chuyen/chuong-4-vuon-xa/", "label": "Chương 04" }
+    ],
+    "chapters": [
+      {
+        "route": "/cau-chuyen/",
+        "aliasRoute": "/cau-chuyen/chuong-1-nguon-coi/",
+        "chapterNum": "01",
+        "metaTitle": "Chương 01: Khởi nguồn từ miền quê Kinh Bắc — Câu chuyện Dokma",
+        "metaDescription": "Lấy cảm hứng từ Đông Mai, một miền quê thuộc vùng đất Kinh Bắc, cái tên Dokma mang theo dấu ấn nguồn cội và khát vọng xây dựng một thương hiệu Việt.",
+        "breadcrumb": [{ "label": "Câu chuyện", "href": "/cau-chuyen/" }, { "label": "Chương 01" }],
+        "eyebrow": "CHƯƠNG 01 / 04",
+        "title": "Khởi nguồn từ miền quê Kinh Bắc",
+        "paragraphs": [
+          "Lấy cảm hứng từ Đông Mai, một miền quê thuộc vùng đất Kinh Bắc, cái tên Dokma mang theo dấu ấn nguồn cội và khát vọng xây dựng một thương hiệu Việt dành cho mẹ và bé. Từ những điều giản dị ấy, hành trình của Dokma được bắt đầu bằng tinh thần bền bỉ và mong muốn tạo ra những sản phẩm đáng tin cậy cho các gia đình."
+        ],
+        "visual": {
+          "tone": "sand",
+          "caption": "Ảnh: làng quê Đông Mai, vùng đất Kinh Bắc"
+        },
+        "callout": {
+          "title": "Đông Mai → Dokma",
+          "text": "Cái tên mang dấu ấn quê hương, cho một thương hiệu Việt."
+        },
+        "prev": { "label": "← Trang chủ", "href": "/" },
+        "next": {
+          "label": "Chương 02: Trưởng thành từ những bước đi kiên trì →",
+          "href": "/cau-chuyen/chuong-2-kien-tri/"
+        }
+      },
+      {
+        "route": "/cau-chuyen/chuong-2-kien-tri/",
+        "chapterNum": "02",
+        "metaTitle": "Chương 02: Trưởng thành từ những bước đi kiên trì — Câu chuyện Dokma",
+        "metaDescription": "Khởi đầu từ quy mô sản xuất nhỏ, Dokma từng bước phát triển năng lực thiết kế, hoàn thiện sản phẩm, tổ chức sản xuất và hệ thống phân phối.",
+        "breadcrumb": [{ "label": "Câu chuyện", "href": "/cau-chuyen/" }, { "label": "Chương 02" }],
+        "eyebrow": "CHƯƠNG 02 / 04",
+        "title": "Trưởng thành từ những bước đi kiên trì",
+        "paragraphs": [
+          "Khởi đầu từ quy mô sản xuất nhỏ, Dokma từng bước phát triển năng lực thiết kế, hoàn thiện sản phẩm, tổ chức sản xuất và xây dựng hệ thống phân phối. Qua từng giai đoạn, điều Dokma luôn theo đuổi không chỉ là tăng trưởng, mà còn là khả năng giữ vững cam kết chất lượng khi thương hiệu ngày càng lớn mạnh."
+        ],
+        "visual": {
+          "tone": "sand",
+          "compact": true,
+          "snailBox": {
+            "eyebrow": "HÌNH TƯỢNG ỐC SÊN",
+            "text": "Một câu chuyện giản dị về sự kiên trì: tiến lên từng bước vững chắc, không ngừng hoàn thiện và trân trọng niềm tin đã nhận được."
+          }
+        },
+        "tags": ["Thiết kế", "Hoàn thiện sản phẩm", "Tổ chức sản xuất", "Hệ thống phân phối"],
+        "prev": {
+          "label": "← Chương 01: Khởi nguồn từ miền quê Kinh Bắc",
+          "href": "/cau-chuyen/"
+        },
+        "next": {
+          "label": "Chương 03: Chất lượng là lời cam kết →",
+          "href": "/cau-chuyen/chuong-3-cam-ket-chat-luong/"
+        }
+      },
+      {
+        "route": "/cau-chuyen/chuong-3-cam-ket-chat-luong/",
+        "chapterNum": "03",
+        "metaTitle": "Chương 03: Chất lượng là lời cam kết — Câu chuyện Dokma",
+        "metaDescription": "Dokma chú trọng lựa chọn chất liệu, phát triển thiết kế, kiểm soát sản xuất và hoàn thiện sản phẩm cho mẹ và bé.",
+        "breadcrumb": [{ "label": "Câu chuyện", "href": "/cau-chuyen/" }, { "label": "Chương 03" }],
+        "eyebrow": "CHƯƠNG 03 / 04",
+        "title": "Chất lượng là lời cam kết",
+        "paragraphs": [
+          "Với những sản phẩm dành cho trẻ nhỏ, Dokma hiểu rằng chất lượng gắn liền với sự an tâm của cha mẹ. Vì vậy, chúng tôi chú trọng việc lựa chọn chất liệu, phát triển thiết kế, kiểm soát quá trình sản xuất và hoàn thiện sản phẩm, hướng tới sự thoải mái, tiện dụng và phù hợp với nhu cầu thực tế của mẹ và bé.",
+          "Mỗi sự lựa chọn của khách hàng là một niềm tin được gửi gắm. Niềm tin ấy nhắc Dokma phải tiếp tục lắng nghe, cải tiến và có trách nhiệm với những gì mang tên mình."
+        ],
+        "visual": {
+          "tone": "mint",
+          "qualitySteps": ["1 · Chất liệu", "2 · Thiết kế", "3 · Kiểm soát", "4 · Hoàn thiện"]
+        },
+        "prev": {
+          "label": "← Chương 02: Trưởng thành từ những bước đi kiên trì",
+          "href": "/cau-chuyen/chuong-2-kien-tri/"
+        },
+        "next": {
+          "label": "Chương 04: Mang niềm tin Việt Nam vươn xa →",
+          "href": "/cau-chuyen/chuong-4-vuon-xa/"
+        }
+      },
+      {
+        "route": "/cau-chuyen/chuong-4-vuon-xa/",
+        "chapterNum": "04",
+        "metaTitle": "Chương 04: Mang niềm tin Việt Nam vươn xa — Câu chuyện Dokma",
+        "metaDescription": "Từ thị trường Việt Nam, Dokma mở rộng tại các quốc gia Đông Nam Á và hướng tới thị trường quốc tế.",
+        "breadcrumb": [{ "label": "Câu chuyện", "href": "/cau-chuyen/" }, { "label": "Chương 04" }],
+        "eyebrow": "CHƯƠNG 04 / 04",
+        "title": "Mang niềm tin Việt Nam vươn xa",
+        "paragraphs": [
+          "Từ thị trường Việt Nam, Dokma từng bước mở rộng sự hiện diện tại các quốc gia Đông Nam Á và hướng tới thị trường quốc tế. Dù phát triển ở đâu, Dokma mong muốn được ghi nhớ là một thương hiệu mẹ và bé Việt Nam có sản phẩm chất lượng, làm việc có trách nhiệm và luôn giữ chữ tín.",
+          "Hành trình phía trước còn dài. Dokma tin rằng vị thế của một thương hiệu không chỉ được đo bằng quy mô, mà còn bằng chất lượng được duy trì qua thời gian và niềm tin được vun đắp từ mỗi gia đình, mỗi đối tác."
+        ],
+        "visual": {
+          "tone": "peach",
+          "signature": "DOKMA – CHÀO BÉ YÊU · From Vietnam, With Love."
+        },
+        "prev": {
+          "label": "← Chương 03: Chất lượng là lời cam kết",
+          "href": "/cau-chuyen/chuong-3-cam-ket-chat-luong/"
+        },
+        "next": {
+          "label": "Tiếp theo: Sứ mệnh của Dokma →",
+          "href": "/cau-chuyen/su-menh/"
+        }
+      }
+    ],
+    "mission": {
+      "route": "/cau-chuyen/su-menh/",
+      "metaTitle": "Sứ mệnh — Câu chuyện Dokma",
+      "metaDescription": "Nâng niu những khởi đầu – Đồng hành cùng sự trưởng thành.",
+      "breadcrumb": [{ "label": "Câu chuyện", "href": "/cau-chuyen/" }, { "label": "Sứ mệnh" }],
+      "eyebrow": "SỨ MỆNH · MISSION",
+      "title": "Nâng niu những khởi đầu – Đồng hành cùng sự trưởng thành.",
+      "description": "Dokma mang trong mình sứ mệnh chăm sóc và đồng hành cùng mẹ và bé từ những năm tháng đầu đời. Thông qua các sản phẩm được phát triển bằng sự tận tâm, chú trọng chất lượng, sự an toàn và tính tiện dụng, Dokma mong muốn mang đến:",
+      "pillars": [
+        { "label": "Sự thoải mái cho trẻ nhỏ", "tone": "sand" },
+        { "label": "Sự an tâm cho cha mẹ", "tone": "mint" },
+        { "label": "Giá trị thiết thực cho mỗi gia đình", "tone": "peach" }
+      ],
+      "prev": { "label": "← Chương 04", "href": "/cau-chuyen/chuong-4-vuon-xa/" },
+      "next": { "label": "Tầm nhìn →", "href": "/cau-chuyen/tam-nhin/" }
+    },
+    "vision": {
+      "route": "/cau-chuyen/tam-nhin/",
+      "metaTitle": "Tầm nhìn — Câu chuyện Dokma",
+      "metaDescription": "Trở thành thương hiệu mẹ và bé Việt Nam có vị thế trên thị trường quốc tế.",
+      "breadcrumb": [{ "label": "Câu chuyện", "href": "/cau-chuyen/" }, { "label": "Tầm nhìn" }],
+      "eyebrow": "TẦM NHÌN · VISION",
+      "title": "Trở thành thương hiệu mẹ và bé Việt Nam có vị thế trên thị trường quốc tế.",
+      "description": "Dokma hướng tới xây dựng thương hiệu mẹ và bé uy tín, chất lượng, mang bản sắc Việt Nam. Dựa trên nền tảng phát triển sản phẩm, năng lực sản xuất và hệ thống phân phối, Dokma không ngừng mở rộng sự hiện diện tại Đông Nam Á và từng bước vươn ra các thị trường quốc tế, đưa sản phẩm mang thương hiệu Việt đến gần hơn với các gia đình trên thế giới.",
+      "foundationsEyebrow": "NỀN TẢNG",
+      "foundations": [
+        { "label": "Phát triển sản phẩm", "href": "/cau-chuyen/nen-tang-phat-trien-san-pham/" },
+        { "label": "Năng lực sản xuất", "href": "/cau-chuyen/nen-tang-nang-luc-san-xuat/" },
+        { "label": "Hệ thống phân phối", "href": "/cau-chuyen/nen-tang-he-thong-phan-phoi/" }
+      ],
+      "journeyEyebrow": "HÀNH TRÌNH",
+      "journey": [
+        { "label": "Việt Nam", "active": true },
+        { "label": "Đông Nam Á", "active": true },
+        { "label": "Quốc tế", "active": false }
+      ],
+      "prev": { "label": "← Sứ mệnh", "href": "/cau-chuyen/su-menh/" },
+      "next": {
+        "label": "Nền tảng: Phát triển sản phẩm →",
+        "href": "/cau-chuyen/nen-tang-phat-trien-san-pham/"
+      }
+    },
+    "pillarDev": {
+      "route": "/cau-chuyen/nen-tang-phat-trien-san-pham/",
+      "metaTitle": "Nền tảng 1: Phát triển sản phẩm — Câu chuyện Dokma",
+      "metaDescription": "Hơn 10 năm lắng nghe mẹ và bé cùng quy trình 5 bước từ nhu cầu đến sản phẩm.",
+      "breadcrumb": [
+        { "label": "Câu chuyện", "href": "/cau-chuyen/" },
+        { "label": "Nền tảng", "href": "/cau-chuyen/tam-nhin/" },
+        { "label": "Phát triển sản phẩm" }
+      ],
+      "eyebrow": "NỀN TẢNG 01 / 03",
+      "title": "Hơn 10 năm lắng nghe mẹ và bé",
+      "metrics": [
+        { "value": "10+ năm", "label": "trong ngành mẹ và bé", "isTemp": false },
+        { "value": "3 ngành", "label": "thời trang bé, đồ lót, phụ kiện", "isTemp": false },
+        { "value": "200+ mẫu", "label": "mới mỗi năm", "isTemp": true },
+        { "value": "30 người", "label": "đội thiết kế và phát triển mẫu", "isTemp": true }
+      ],
+      "processHeading": "Từ nhu cầu đến sản phẩm",
+      "steps": [
+        { "num": "01", "title": "Lắng nghe nhu cầu mẹ và bé" },
+        { "num": "02", "title": "Thiết kế và phát triển mẫu" },
+        { "num": "03", "title": "Chọn chất liệu an toàn" },
+        { "num": "04", "title": "Thử nghiệm, hoàn thiện" },
+        { "num": "05", "title": "Đưa vào sản xuất" }
+      ],
+      "note": "Số màu cam là số tạm, cần Dokma xác nhận trước khi đăng.",
+      "prev": { "label": "← Tầm nhìn", "href": "/cau-chuyen/tam-nhin/" },
+      "next": {
+        "label": "Nền tảng: Năng lực sản xuất →",
+        "href": "/cau-chuyen/nen-tang-nang-luc-san-xuat/"
+      }
+    },
+    "pillarMfg": {
+      "route": "/cau-chuyen/nen-tang-nang-luc-san-xuat/",
+      "metaTitle": "Nền tảng 2: Năng lực sản xuất — Câu chuyện Dokma",
+      "metaDescription": "Nhà máy riêng tại Bắc Giang và Thanh Hóa, chủ động khép kín từ mẫu đến thành phẩm.",
+      "breadcrumb": [
+        { "label": "Câu chuyện", "href": "/cau-chuyen/" },
+        { "label": "Nền tảng", "href": "/cau-chuyen/tam-nhin/" },
+        { "label": "Năng lực sản xuất" }
+      ],
+      "eyebrow": "NỀN TẢNG 02 / 03",
+      "title": "Nhà máy riêng, chủ động từ mẫu đến thành phẩm",
+      "factories": [
+        {
+          "name": "Nhà máy Bắc Giang",
+          "tone": "mint",
+          "specs": [
+            { "label": "Công suất:", "value": "≈ 50.000 sản phẩm/tháng", "isTemp": true },
+            { "label": "Công nhân:", "value": "≈ 1.000 người", "isTemp": true },
+            { "label": "Sản xuất:", "value": "thời trang bé, đồ lót", "isTemp": true },
+            { "label": "Diện tích:", "value": "[ … ] m²", "isTemp": true }
+          ]
+        },
+        {
+          "name": "Nhà máy Thanh Hóa",
+          "tone": "sand",
+          "specs": [
+            { "label": "Công suất:", "value": "≈ 50.000 sản phẩm/tháng", "isTemp": true },
+            { "label": "Công nhân:", "value": "≈ 1.000 người", "isTemp": true },
+            { "label": "Sản xuất:", "value": "phụ kiện, đồ lót", "isTemp": true },
+            { "label": "Diện tích:", "value": "[ … ] m²", "isTemp": true }
+          ]
+        }
+      ],
+      "summary": [
+        { "value": "≈ 100.000", "label": "sản phẩm mỗi tháng", "isTemp": true },
+        { "value": "≈ 2.000", "label": "công nhân", "isTemp": true },
+        {
+          "value": "Khép kín",
+          "label": "từ phát triển mẫu, sản xuất đến kiểm tra",
+          "isTemp": false
+        }
+      ],
+      "note": "Số màu cam là số tạm, cần Dokma xác nhận: công suất, số công nhân, mặt hàng từng nhà máy, diện tích.",
+      "prev": {
+        "label": "← Phát triển sản phẩm",
+        "href": "/cau-chuyen/nen-tang-phat-trien-san-pham/"
+      },
+      "next": {
+        "label": "Nền tảng: Hệ thống phân phối →",
+        "href": "/cau-chuyen/nen-tang-he-thong-phan-phoi/"
+      }
+    },
+    "pillarDist": {
+      "route": "/cau-chuyen/nen-tang-he-thong-phan-phoi/",
+      "metaTitle": "Nền tảng 3: Hệ thống phân phối — Câu chuyện Dokma",
+      "metaDescription": "Nhà phân phối tại các tỉnh thành cùng đối tác bán lẻ và chuỗi cửa hàng của Dokma.",
+      "breadcrumb": [
+        { "label": "Câu chuyện", "href": "/cau-chuyen/" },
+        { "label": "Nền tảng", "href": "/cau-chuyen/tam-nhin/" },
+        { "label": "Hệ thống phân phối" }
+      ],
+      "eyebrow": "NỀN TẢNG 03 / 03",
+      "title": "Nhà phân phối tại các tỉnh thành",
+      "filterLabel": "Lọc:",
+      "filterAllOption": "Chọn tỉnh/thành",
+      "provinceOptions": [
+        { "value": "tinh-1", "label": "[Tỉnh/thành] · Mẫu 1" },
+        { "value": "tinh-2", "label": "[Tỉnh/thành] · Mẫu 2" },
+        { "value": "tinh-3", "label": "[Tỉnh/thành] · Mẫu 3" }
+      ],
+      "tableHeaders": ["Tỉnh/thành", "Người liên hệ", "Công ty", "Điện thoại", "Địa chỉ"],
+      "rows": [
+        {
+          "provinceKey": "tinh-1",
+          "cells": [
+            "[Tỉnh/thành]",
+            "[Họ tên]",
+            "[Tên công ty, nếu có]",
+            "[Số điện thoại]",
+            "[Địa chỉ]"
+          ]
+        },
+        {
+          "provinceKey": "tinh-2",
+          "cells": [
+            "[Tỉnh/thành]",
+            "[Họ tên]",
+            "[Tên công ty, nếu có]",
+            "[Số điện thoại]",
+            "[Địa chỉ]"
+          ]
+        },
+        {
+          "provinceKey": "tinh-3",
+          "cells": [
+            "[Tỉnh/thành]",
+            "[Họ tên]",
+            "[Tên công ty, nếu có]",
+            "[Số điện thoại]",
+            "[Địa chỉ]"
+          ]
+        }
+      ],
+      "emptyTableMessage": "Không tìm thấy nhà phân phối phù hợp. Vui lòng liên hệ Dokma để được kết nối.",
+      "partnersHeading": "Đối tác bán lẻ và chuỗi cửa hàng",
+      "partners": [
+        { "logo": "[Logo]", "name": "[Chuỗi mẹ và bé]" },
+        { "logo": "[Logo]", "name": "[Chuỗi mẹ và bé]" },
+        { "logo": "[Logo]", "name": "[Siêu thị]" },
+        { "logo": "[Logo]", "name": "[Siêu thị]" },
+        { "logo": "[Logo]", "name": "[Shop đối tác]" },
+        { "logo": "[Logo]", "name": "[Shop đối tác]" }
+      ],
+      "note": "Chờ Dokma gửi danh sách thật. Chỉ đăng thông tin nhà phân phối và logo đối tác đã đồng ý công khai.",
+      "prev": {
+        "label": "← Năng lực sản xuất",
+        "href": "/cau-chuyen/nen-tang-nang-luc-san-xuat/"
+      },
+      "next": { "label": "5 giá trị cốt lõi →", "href": "/cau-chuyen/gia-tri-cot-loi/" }
+    },
+    "values": {
+      "route": "/cau-chuyen/gia-tri-cot-loi/",
+      "metaTitle": "5 giá trị cốt lõi — Câu chuyện Dokma",
+      "metaDescription": "Tận tâm, Chất lượng, Uy tín, Đổi mới, Bền vững — 5 giá trị cốt lõi dẫn dắt Dokma.",
+      "breadcrumb": [
+        { "label": "Câu chuyện", "href": "/cau-chuyen/" },
+        { "label": "Giá trị cốt lõi" }
+      ],
+      "eyebrow": "CÂU CHUYỆN › GIÁ TRỊ CỐT LÕI",
+      "title": "5 giá trị cốt lõi",
+      "items": [
+        {
+          "title": "01 Tận tâm",
+          "en": "Dedication",
+          "statement": "Đặt tình yêu thương và sự tận tâm vào từng sản phẩm.",
+          "description": "Lắng nghe, thấu hiểu nhu cầu của mẹ và bé, làm việc bằng trách nhiệm và sự chăm chút trong từng chi tiết."
+        },
+        {
+          "title": "02 Chất lượng",
+          "en": "Quality",
+          "statement": "Chất lượng là nền tảng của niềm tin.",
+          "description": "Chú trọng sự an toàn, thoải mái, tính phù hợp; kiểm soát chất lượng từ phát triển mẫu đến sản xuất và phân phối."
+        },
+        {
+          "title": "03 Uy tín",
+          "en": "Trust",
+          "statement": "Giữ chữ tín trong mọi cam kết.",
+          "description": "Đề cao sự trung thực, minh bạch, đúng cam kết với khách hàng, đối tác và người lao động."
+        },
+        {
+          "title": "04 Đổi mới",
+          "en": "Innovation",
+          "statement": "Không ngừng cải tiến để tạo ra giá trị tốt hơn.",
+          "description": "Chủ động học hỏi, cải tiến thiết kế, nguyên vật liệu, công nghệ và cách thức vận hành."
+        },
+        {
+          "title": "05 Bền vững",
+          "en": "Sustainability",
+          "statement": "Phát triển hài hòa cùng con người và cộng đồng.",
+          "description": "Coi trọng môi trường làm việc, sự phát triển của đội ngũ, hợp tác lâu dài và trách nhiệm xã hội."
+        }
+      ],
+      "prev": {
+        "label": "← Nền tảng: Hệ thống phân phối",
+        "href": "/cau-chuyen/nen-tang-he-thong-phan-phoi/"
+      },
+      "next": { "label": "Xem sản phẩm Dokma →", "href": "/san-pham/" }
+    }
+  },
+  "products": {
+    "overview": {
+      "route": "/san-pham/",
+      "metaTitle": "Sản phẩm Dokma — Cho mẹ, bé và cả gia đình",
+      "metaDescription": "Phòng trưng bày 3 ngành hàng Dokma: Thời trang bé, Đồ lót mẹ & bé, Phụ kiện. Không bán hàng trực tiếp, liên hệ đối tác.",
+      "eyebrow": "SẢN PHẨM DOKMA",
+      "title": "Cho mẹ, bé và cả gia đình",
+      "description": "Phát triển bằng sự tận tâm, chú trọng chất lượng, sự an toàn và tính tiện dụng.",
+      "categories": [
+        {
+          "title": "Thời trang bé",
+          "description": "Quần áo cho bé từ sơ sinh",
+          "actionLabel": "Xem ngành hàng →",
+          "tone": "mint",
+          "href": "/san-pham/thoi-trang-be/"
+        },
+        {
+          "title": "Đồ lót mẹ & bé",
+          "description": "Đồ lót cho mẹ và cho bé",
+          "actionLabel": "Xem ngành hàng →",
+          "tone": "peach",
+          "href": "/san-pham/thoi-trang-be/"
+        },
+        {
+          "title": "Phụ kiện",
+          "description": "Đồ dùng chăm sóc hằng ngày",
+          "actionLabel": "Xem ngành hàng →",
+          "tone": "sand",
+          "href": "/san-pham/thoi-trang-be/"
+        }
+      ]
+    },
+    "categorySample": {
+      "route": "/san-pham/thoi-trang-be/",
+      "metaTitle": "Thời trang bé — Sản phẩm Dokma",
+      "metaDescription": "Quần áo cho bé, chú trọng sự thoải mái, an toàn và tiện dụng.",
+      "breadcrumb": [{ "label": "Sản phẩm", "href": "/san-pham/" }, { "label": "Thời trang bé" }],
+      "title": "Thời trang bé",
+      "description": "Quần áo cho bé, chú trọng sự thoải mái, an toàn và tiện dụng.",
+      "highlights": [
+        { "title": "Chất liệu", "description": "Thông tin rõ ràng, đã kiểm chứng" },
+        { "title": "Thiết kế", "description": "Thoải mái cho bé, tiện cho mẹ" },
+        { "title": "Chăm sóc", "description": "Hướng dẫn giặt, bảo quản" }
+      ],
+      "filterLabel": "Độ tuổi:",
+      "filters": [
+        { "value": "all", "label": "Tất cả" },
+        { "value": "so-sinh", "label": "Sơ sinh" },
+        { "value": "6-12-thang", "label": "6–12 tháng" },
+        { "value": "1-3-tuoi", "label": "1–3 tuổi" }
+      ],
+      "items": [
+        {
+          "name": "[Tên sản phẩm]",
+          "ageTag": "so-sinh",
+          "ageLabel": "Sơ sinh",
+          "tone": "sand",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "ageTag": "so-sinh",
+          "ageLabel": "Sơ sinh",
+          "tone": "peach",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "ageTag": "6-12-thang",
+          "ageLabel": "6–12 tháng",
+          "tone": "sand",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "ageTag": "6-12-thang",
+          "ageLabel": "6–12 tháng",
+          "tone": "mint",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "ageTag": "1-3-tuoi",
+          "ageLabel": "1–3 tuổi",
+          "tone": "sand",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "ageTag": "1-3-tuoi",
+          "ageLabel": "1–3 tuổi",
+          "tone": "peach",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        }
+      ],
+      "emptyMessage": "Chưa có sản phẩm tiêu biểu cho nhóm độ tuổi này."
+    },
+    "detailSample": {
+      "route": "/san-pham/thoi-trang-be/ten-san-pham/",
+      "metaTitle": "[Tên sản phẩm] — Thời trang bé | Dokma",
+      "metaDescription": "Thông tin chất liệu, độ tuổi, bảng size dạng chữ và hướng dẫn chăm sóc sản phẩm Dokma.",
+      "breadcrumb": [
+        { "label": "Sản phẩm", "href": "/san-pham/" },
+        { "label": "Thời trang bé", "href": "/san-pham/thoi-trang-be/" },
+        { "label": "[Tên sản phẩm]" }
+      ],
+      "eyebrow": "THỜI TRANG BÉ",
+      "title": "[Tên sản phẩm]",
+      "description": "Mô tả ngắn: sản phẩm dành cho ai, lợi ích khi sử dụng.",
+      "thumbs": [
+        { "tone": "sand", "label": "Góc chụp chính diện sản phẩm" },
+        { "tone": "sand", "label": "Góc chụp chi tiết chất liệu" },
+        { "tone": "peach", "label": "Góc chụp đường may hoàn thiện" },
+        { "tone": "mint", "label": "Góc chụp phối đồ thực tế" }
+      ],
+      "specs": [
+        { "key": "Chất liệu", "value": "[Thành phần vải, đã kiểm chứng]" },
+        { "key": "Độ tuổi", "value": "[Ví dụ: 0–12 tháng]" },
+        { "key": "Màu sắc", "value": "[Các màu hiện có]" },
+        { "key": "Bảng size", "value": "Dạng chữ, đủ mọi size, 3 ngôn ngữ" },
+        { "key": "Chăm sóc", "value": "Hướng dẫn giặt và bảo quản" },
+        { "key": "Chứng nhận", "value": "[Logo chứng nhận áp dụng cho sản phẩm]" }
+      ],
+      "inquiryLabel": "Hỏi về sản phẩm này",
+      "inquiryHref": "/lien-he/?san-pham=%5BT%C3%AAn%20s%E1%BA%A3n%20ph%E1%BA%A9m%5D",
+      "shareLabel": "Chia sẻ"
+    }
+  },
+  "collections": {
+    "list": {
+      "route": "/bo-suu-tap/",
+      "metaTitle": "Bộ sưu tập theo mùa — Dokma",
+      "metaDescription": "Thiết kế cho từng mùa, từng khoảnh khắc. Khám phá lookbook các bộ sưu tập của Dokma.",
+      "eyebrow": "BỘ SƯU TẬP",
+      "title": "Thiết kế cho từng mùa, từng khoảnh khắc",
+      "items": [
+        {
+          "meta": "MỚI NHẤT · [MÙA, NĂM]",
+          "title": "[Tên bộ sưu tập]",
+          "tone": "peach",
+          "featured": true,
+          "href": "/bo-suu-tap/ten-bo/"
+        },
+        {
+          "meta": "[MÙA, NĂM]",
+          "title": "[Tên bộ sưu tập]",
+          "tone": "mint",
+          "featured": false,
+          "href": "/bo-suu-tap/ten-bo/"
+        },
+        {
+          "meta": "[MÙA, NĂM]",
+          "title": "[Tên bộ sưu tập]",
+          "tone": "sand",
+          "featured": false,
+          "href": "/bo-suu-tap/ten-bo/"
+        }
+      ]
+    },
+    "lookbook": {
+      "route": "/bo-suu-tap/ten-bo/",
+      "metaTitle": "[Tên bộ sưu tập] — Lookbook Dokma",
+      "metaDescription": "Câu chuyện cảm hứng thiết kế, ảnh lookbook và các sản phẩm trong bộ sưu tập Dokma.",
+      "eyebrow": "[MÙA · NĂM]",
+      "title": "[Tên bộ sưu tập]",
+      "description": "Câu chuyện ngắn về cảm hứng thiết kế của bộ sưu tập, 3–4 câu.",
+      "zoomHint": "Xem lớn",
+      "shots": [
+        {
+          "tone": "sand",
+          "tall": true,
+          "title": "Ảnh lookbook 01 — [Tên bộ sưu tập]",
+          "desc": "Ảnh lookbook khổ lớn chờ ảnh thật WebP từ Dokma."
+        },
+        {
+          "tone": "mint",
+          "tall": false,
+          "title": "Ảnh lookbook 02 — [Tên bộ sưu tập]",
+          "desc": "Chi tiết chất liệu và phom dáng của bộ sưu tập."
+        },
+        {
+          "tone": "sand",
+          "tall": true,
+          "title": "Ảnh lookbook 03 — [Tên bộ sưu tập]",
+          "desc": "Khoảnh khắc tự nhiên mẹ và bé trong bộ sưu tập."
+        },
+        {
+          "tone": "peach",
+          "tall": false,
+          "title": "Ảnh lookbook 04 — [Tên bộ sưu tập]",
+          "desc": "Phối trang phục theo mùa cho bé."
+        },
+        {
+          "tone": "peach",
+          "tall": false,
+          "title": "Ảnh lookbook 05 — [Tên bộ sưu tập]",
+          "desc": "Cận cảnh đường may và chi tiết hoàn thiện."
+        },
+        {
+          "tone": "mint",
+          "tall": false,
+          "title": "Ảnh lookbook 06 — [Tên bộ sưu tập]",
+          "desc": "Tông màu tự nhiên, ấm áp của bộ sưu tập."
+        }
+      ],
+      "productsHeading": "Sản phẩm trong bộ sưu tập",
+      "pagerPrev": "← Bộ trước",
+      "pagerAll": "Tất cả",
+      "pagerNext": "Bộ sau →",
+      "products": [
+        {
+          "name": "[Tên sản phẩm]",
+          "tone": "sand",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "tone": "mint",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "tone": "peach",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "tone": "sand",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "tone": "sand",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        },
+        {
+          "name": "[Tên sản phẩm]",
+          "tone": "mint",
+          "href": "/san-pham/thoi-trang-be/ten-san-pham/"
+        }
+      ]
+    }
+  },
+  "judoby": {
+    "route": "/judoby/",
+    "metaTitle": "JUDOBY — Một thương hiệu của Dokma",
+    "metaDescription": "Dòng sản phẩm cao cấp của Dokma với nhận diện riêng về chất liệu, thiết kế và hoàn thiện.",
+    "eyebrow": "MỘT THƯƠNG HIỆU CỦA DOKMA",
+    "title": "JUDOBY",
+    "positioning": "[Câu định vị Judoby]",
+    "pillars": [
+      { "title": "Chất liệu", "description": "[Điểm khác biệt về chất liệu]" },
+      { "title": "Thiết kế", "description": "[Điểm khác biệt về thiết kế]" },
+      { "title": "Hoàn thiện", "description": "[Điểm khác biệt về hoàn thiện]" }
+    ],
+    "gallery": [
+      { "tone": "dark", "label": "Ảnh Judoby 01" },
+      { "tone": "sand", "label": "Ảnh Judoby 02" },
+      { "tone": "dark", "label": "Ảnh Judoby 03" },
+      { "tone": "sand", "label": "Ảnh Judoby 04" }
+    ]
+  },
+  "certifications": {
+    "route": "/chung-nhan/",
+    "metaTitle": "Chứng nhận quốc tế — Dokma",
+    "metaDescription": "Đạt tiêu chuẩn để vươn ra quốc tế. Mỗi chứng nhận có bản gốc để đối tác xem và tải về.",
+    "eyebrow": "CHẤT LƯỢNG ĐƯỢC CÔNG NHẬN",
+    "title": "Đạt tiêu chuẩn để vươn ra quốc tế",
+    "description": "Mỗi chứng nhận có bản gốc để đối tác xem và tải về.",
+    "filterLabel": "Lọc:",
+    "filters": [
+      { "value": "all", "label": "Tất cả" },
+      { "value": "nha-may", "label": "Nhà máy" },
+      { "value": "san-pham", "label": "Sản phẩm" },
+      { "value": "chat-lieu", "label": "Chất liệu" }
+    ],
+    "items": [
+      {
+        "title": "[Tên chứng nhận]",
+        "scopeTag": "nha-may",
+        "scope": "Phạm vi: [nhà máy / sản phẩm]",
+        "issuer": "Cấp bởi: [tổ chức]",
+        "validity": "Hiệu lực: [đến năm]",
+        "action": "Xem chứng nhận →"
+      },
+      {
+        "title": "[Tên chứng nhận]",
+        "scopeTag": "san-pham",
+        "scope": "Phạm vi: [nhà máy / sản phẩm]",
+        "issuer": "Cấp bởi: [tổ chức]",
+        "validity": "Hiệu lực: [đến năm]",
+        "action": "Xem chứng nhận →"
+      },
+      {
+        "title": "[Tên chứng nhận]",
+        "scopeTag": "chat-lieu",
+        "scope": "Phạm vi: [nhà máy / sản phẩm]",
+        "issuer": "Cấp bởi: [tổ chức]",
+        "validity": "Hiệu lực: [đến năm]",
+        "action": "Xem chứng nhận →"
+      },
+      {
+        "title": "[Tên chứng nhận]",
+        "scopeTag": "nha-may,san-pham",
+        "scope": "Phạm vi: [nhà máy / sản phẩm]",
+        "issuer": "Cấp bởi: [tổ chức]",
+        "validity": "Hiệu lực: [đến năm]",
+        "action": "Xem chứng nhận →"
+      }
+    ],
+    "emptyMessage": "Chưa có chứng nhận nào thuộc nhóm lọc này."
+  },
+  "news": {
+    "route": "/tin-tuc/",
+    "metaTitle": "Tin tức Dokma — Sự kiện, sản phẩm mới và thị trường",
+    "metaDescription": "Cập nhật hoạt động hội chợ quốc tế, ra mắt bộ sưu tập mới và mở rộng thị trường của Dokma.",
+    "title": "Tin tức Dokma",
+    "filters": [
+      { "value": "all", "label": "Tất cả" },
+      { "value": "su-kien", "label": "Sự kiện" },
+      { "value": "san-pham-moi", "label": "Sản phẩm mới" },
+      { "value": "thi-truong", "label": "Thị trường" }
+    ],
+    "featured": {
+      "tag": "su-kien",
+      "meta": "SỰ KIỆN · [Ngày đăng]",
+      "title": "Dokma tham gia [tên hội chợ quốc tế]",
+      "excerpt": "Đoạn mở đầu 2 dòng tóm tắt nội dung bài viết…",
+      "tone": "mint"
+    },
+    "items": [
+      {
+        "tag": "san-pham-moi",
+        "meta": "SẢN PHẨM MỚI · [Ngày]",
+        "title": "Ra mắt bộ sưu tập [tên bộ]",
+        "tone": "peach"
+      },
+      {
+        "tag": "thi-truong",
+        "meta": "THỊ TRƯỜNG · [Ngày]",
+        "title": "Dokma có mặt tại [quốc gia]",
+        "tone": "sand"
+      },
+      {
+        "tag": "su-kien",
+        "meta": "SỰ KIỆN · [Ngày]",
+        "title": "[Tiêu đề tin]",
+        "tone": "sand"
+      }
+    ],
+    "emptyMessage": "Chưa có bài viết nào trong chuyên mục này."
+  },
+  "contact": {
+    "route": "/lien-he/",
+    "metaTitle": "Liên hệ Dokma — Đối tác, nhà phân phối và báo chí",
+    "metaDescription": "Nhắn tin nhanh qua Zalo, WhatsApp, LINE, Email hoặc gửi lời nhắn qua biểu mẫu liên hệ chính thức của Dokma.",
+    "eyebrow": "LIÊN HỆ",
+    "title": "Hãy trò chuyện cùng Dokma",
+    "description": "Đối tác, nhà phân phối, báo chí: để lại lời nhắn, Dokma phản hồi trong [X] ngày làm việc.",
+    "channels": [
+      { "label": "Zalo", "href": "#kenh-lien-he" },
+      { "label": "WhatsApp", "href": "#kenh-lien-he" },
+      { "label": "LINE", "href": "#kenh-lien-he" },
+      { "label": "Email", "href": "#kenh-lien-he" }
+    ],
+    "officeTitle": "Văn phòng Dokma",
+    "officeDetails": "[Địa chỉ văn phòng] · [Hotline]",
+    "form": {
+      "fullNameLabel": "Họ và tên",
+      "companyLabel": "Công ty",
+      "countryLabel": "Quốc gia",
+      "emailLabel": "Email",
+      "topicLabel": "Bạn quan tâm",
+      "topics": ["Phân phối / Hợp tác", "Hỏi về sản phẩm", "Báo chí / Truyền thông", "Khác"],
+      "messageLabel": "Lời nhắn",
+      "submitLabel": "Gửi lời nhắn"
+    },
+    "toastTitle": "Cảm ơn bạn, Dokma đã nhận lời nhắn",
+    "toastBody": "Chúng tôi sẽ phản hồi trong [X] ngày làm việc."
+  },
+  "styleguide": {
+    "metaTitle": "Styleguide nội bộ — Dokma Design System",
+    "metaDescription": "Trang nội bộ kiểm tra hệ thống token, typography và component dùng chung của website dokma.vn.",
+    "eyebrow": "NỘI BỘ · DESIGN SYSTEM",
+    "title": "Dokma UI Styleguide",
+    "description": "Đối chiếu trực tiếp token, typography (Be Vietnam Pro) và bộ component từ file Figma qDiYGWeISJGnFf7fL6OtpA. Trang này chỉ dùng nội bộ và luôn gắn noindex."
+  }
+}

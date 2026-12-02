@@ -1,0 +1,25 @@
+{
+  "name": "dokma-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Brand website for Dokma (dokma.vn) built with vanilla HTML, CSS, and ES Modules.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "lint:js": "eslint .",
+    "lint:css": "stylelint \"src/css/**/*.css\"",
+    "lint": "npm run lint:js && npm run lint:css",
+    "format": "prettier --write \"src/**/*.{css,js,json,html}\" \"scripts/**/*.mjs\" \"api/**/*.js\" \"docs/**/*.md\" \"README.md\"",
+    "format:check": "prettier --check \"src/**/*.{css,js,json,html}\" \"scripts/**/*.mjs\" \"api/**/*.js\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.0",
+    "eslint": "^9.25.0",
+    "globals": "^16.0.0",
+    "prettier": "^3.5.3",
+    "stylelint": "^16.18.0",
+    "stylelint-config-standard": "^38.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+/* Callouts & Highlight Boxes (Story Chapter 1, Chapter 2, Contact Office) */
+
+.callout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding: var(--space-24);
+  border-radius: var(--radius-md);
+}
+
+.callout--warm {
+  background-color: var(--color-bg-canvas);
+  border: 1px solid var(--color-border-warm);
+}
+
+.callout--tint {
+  background-color: var(--color-bg-tint-green);
+}
+
+.callout__title {
+  font-size: var(--text-h3-size);
+  font-weight: 700;
+  color: var(--color-text-brand);
+}
+
+.callout__text {
+  font-size: var(--text-body-size);
+  color: var(--color-text-secondary);
+}

@@ -1,0 +1,89 @@
+/* Collections listing & Lookbook masonry layouts (Slides 19–20) */
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-24);
+}
+
+@media (min-width: 960px) {
+  .collections-grid {
+    grid-template-columns: 1.6fr 1fr 1fr;
+  }
+}
+
+.collection-tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.collection-tile__meta {
+  font-size: var(--text-eyebrow-size);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-brand);
+}
+
+.collection-tile__title {
+  font-size: var(--text-h3-size);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+/* Asymmetric Lookbook Grid (Slide 20) */
+.lookbook-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-16);
+}
+
+@media (min-width: 768px) {
+  .lookbook-grid {
+    grid-template-columns: 1.35fr 1fr 1.35fr 1fr;
+    grid-auto-rows: 190px;
+  }
+
+  .lookbook-shot--tall {
+    grid-row: span 2;
+  }
+}
+
+.lookbook-shot {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 180px;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  text-align: left;
+}
+
+.lookbook-shot__hint {
+  position: absolute;
+  right: var(--space-12);
+  bottom: var(--space-12);
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-full);
+  background-color: rgb(30 34 32 / 72%);
+  color: var(--color-text-inverse);
+  font-size: var(--text-caption-size);
+  font-weight: 600;
+}
+
+.lookbook-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+  font-size: var(--text-small-size);
+  color: var(--color-text-secondary);
+}
+
+.lookbook-pager__link:hover {
+  color: var(--color-text-brand);
+}
