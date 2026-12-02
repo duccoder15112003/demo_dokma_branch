@@ -1,0 +1,55 @@
+/* Judoby Luxury Sub-brand Page (Slide 21) */
+
+.judoby-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-32);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .judoby-hero {
+    grid-template-columns: minmax(0, 460px) 1fr;
+    gap: var(--space-64);
+  }
+}
+
+.judoby-hero__title {
+  font-size: var(--text-judoby-size);
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  line-height: 1.15;
+  color: var(--color-text-judoby-gold);
+}
+
+.judoby-pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-24);
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--color-border-judoby);
+}
+
+@media (min-width: 768px) {
+  .judoby-pillars {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-32);
+  }
+}
+
+.judoby-pillar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.judoby-pillar__title {
+  font-size: var(--text-ui-size);
+  font-weight: 700;
+  color: var(--color-text-inverse);
+}
+
+.judoby-pillar__desc {
+  font-size: var(--text-small-size);
+  color: var(--color-text-judoby-muted);
+}

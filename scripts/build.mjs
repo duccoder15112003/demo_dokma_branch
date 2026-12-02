@@ -1,5 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { CHECK_ICON_SVG, DOKMA_LOGO_SVG, escapeHtml, interpolate } from "./renderers/common.mjs";
+import { buildStoryPages } from "./renderers/story.mjs";
+import { buildCatalogPages } from "./renderers/catalog.mjs";
 
 const ROOT = process.cwd();
 const SRC_DIR = path.join(ROOT, "src");
@@ -23,31 +26,16 @@ const CSS_ORDER = [
   "css/components/form.css",
   "css/components/lightbox.css",
   "css/pages/home.css",
+  "css/pages/story.css",
+  "css/pages/products.css",
+  "css/pages/collections.css",
+  "css/pages/judoby.css",
+  "css/pages/inner.css",
   "css/pages/styleguide.css",
 ];
 
-const CHECK_ICON_SVG = `<svg class="values-strip__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-  <circle cx="10" cy="10" r="8.5" stroke="#0D6E3B" stroke-width="1.5"/>
-  <path d="M6.8 10.2L9 12.4L13.5 7.8" stroke="#0D6E3B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>`;
-
-const DOKMA_LOGO_SVG = `<svg class="site-header__logo-mark" viewBox="0 0 26 22" fill="none" aria-hidden="true">
-  <path d="M11 19C6.03 19 2 15.19 2 10.5C2 5.81 6.03 2 11 2C15.42 2 19 5.36 19 9.5C19 12.81 16.31 15.5 13 15.5C10.51 15.5 8.5 13.49 8.5 11C8.5 9.07 10.07 7.5 12 7.5C13.38 7.5 14.5 8.62 14.5 10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M4 19H21.5C22.88 19 24 17.88 24 16.5V12.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M21 7.5L19.5 4M24 8.5L24.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-</svg>`;
-
-function escapeHtml(value) {
-  return String(value)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
-}
-
-function interpolate(template, map) {
-  return template.replace(/\{\{(\w+)\}\}/g, (_, key) => (key in map ? map[key] : ""));
-}
+// Configured locales ready for /en and /th expansion by adding en.json / th.json
+const LOCALES = [{ code: "vi", prefix: "", contentFile: "content/vi.json" }];
 
 async function readSrc(relPath) {
   return fs.readFile(path.join(SRC_DIR, relPath), "utf8");
@@ -105,10 +93,11 @@ async function buildCssBundle() {
   await fs.writeFile(path.join(outDir, "main.css"), chunks.join("\n\n"), "utf8");
 }
 
-async function renderPage({
+function renderPage({
   partials,
   content,
   route,
+  canonicalRoute,
   activeNav,
   metaTitle,
   metaDescription,
@@ -117,7 +106,8 @@ async function renderPage({
   includeCtaBand = true,
 }) {
   const { site, nav, baseUrl, locale } = content;
-  const cleanRoute = route.startsWith("/") ? route : `/${route}`;
+  const targetCanonical = canonicalRoute || route;
+  const cleanRoute = targetCanonical.startsWith("/") ? targetCanonical : `/${targetCanonical}`;
   const canonicalUrl = `${baseUrl}${cleanRoute}`;
   const hreflangVi = canonicalUrl;
   const hreflangEn = `${baseUrl}/en${cleanRoute}`;
@@ -182,25 +172,10 @@ async function renderPage({
   });
 }
 
-async function main() {
-  await fs.rm(DIST_DIR, { recursive: true, force: true });
-  await fs.mkdir(DIST_DIR, { recursive: true });
-
-  await buildCssBundle();
-  await copyDir(path.join(SRC_DIR, "js"), path.join(DIST_DIR, "assets/js"));
-  await copyDir(path.join(SRC_DIR, "assets"), path.join(DIST_DIR, "assets"));
-
-  const content = JSON.parse(await readSrc("content/vi.json"));
-  const partials = {
-    layout: await readSrc("partials/layout.html"),
-    header: await readSrc("partials/header.html"),
-    ctaBand: await readSrc("partials/cta-band.html"),
-    footer: await readSrc("partials/footer.html"),
-  };
-
-  // 1. Homepage (/)
+async function buildHomePage(content) {
   const homeTpl = await readSrc("templates/home.html");
   const { home } = content;
+
   const statsHtml = home.stats
     .map(
       (s) =>
@@ -223,7 +198,7 @@ async function main() {
     )
     .join("\n            ");
 
-  const homeMain = interpolate(homeTpl, {
+  const mainHtml = interpolate(homeTpl, {
     heroEyebrow: escapeHtml(home.hero.eyebrow),
     heroTitle: escapeHtml(home.hero.title),
     heroDescription: escapeHtml(home.hero.description),
@@ -249,37 +224,66 @@ async function main() {
     coreValuesHtml,
   });
 
-  const homeHtml = await renderPage({
-    partials,
-    content,
+  return {
     route: "/",
     activeNav: "",
     metaTitle: home.metaTitle,
     metaDescription: home.metaDescription,
-    mainHtml: homeMain,
-  });
-  await writeRouteHtml("/", homeHtml);
+    mainHtml,
+  };
+}
 
-  // 2. Internal Styleguide (/_styleguide/)
+async function buildStyleguidePage(content) {
   const sgTpl = await readSrc("templates/styleguide.html");
   const { styleguide } = content;
-  const sgMain = interpolate(sgTpl, {
-    eyebrow: escapeHtml(styleguide.eyebrow),
-    title: escapeHtml(styleguide.title),
-    description: escapeHtml(styleguide.description),
-  });
-  const sgHtml = await renderPage({
-    partials,
-    content,
+  return {
     route: "/_styleguide/",
     activeNav: "",
     metaTitle: styleguide.metaTitle,
     metaDescription: styleguide.metaDescription,
-    mainHtml: sgMain,
-  });
-  await writeRouteHtml("/_styleguide/", sgHtml);
+    mainHtml: interpolate(sgTpl, {
+      eyebrow: escapeHtml(styleguide.eyebrow),
+      title: escapeHtml(styleguide.title),
+      description: escapeHtml(styleguide.description),
+    }),
+  };
+}
 
-  process.stdout.write("Build completed: 2 pages generated (/, /_styleguide/).\n");
+async function main() {
+  await fs.rm(DIST_DIR, { recursive: true, force: true });
+  await fs.mkdir(DIST_DIR, { recursive: true });
+
+  await buildCssBundle();
+  await copyDir(path.join(SRC_DIR, "js"), path.join(DIST_DIR, "assets/js"));
+  await copyDir(path.join(SRC_DIR, "assets"), path.join(DIST_DIR, "assets"));
+
+  const partials = {
+    layout: await readSrc("partials/layout.html"),
+    header: await readSrc("partials/header.html"),
+    ctaBand: await readSrc("partials/cta-band.html"),
+    footer: await readSrc("partials/footer.html"),
+  };
+
+  let totalPages = 0;
+
+  for (const loc of LOCALES) {
+    const content = JSON.parse(await readSrc(loc.contentFile));
+    const pageSpecs = [
+      await buildHomePage(content),
+      ...buildStoryPages(content.story),
+      ...buildCatalogPages(content),
+      await buildStyleguidePage(content),
+    ];
+
+    for (const spec of pageSpecs) {
+      const fullRoute = `${loc.prefix}${spec.route}`;
+      const html = renderPage({ partials, content, ...spec });
+      await writeRouteHtml(fullRoute, html);
+      totalPages += 1;
+    }
+  }
+
+  process.stdout.write(`Build completed: ${totalPages} HTML pages generated in dist/.\n`);
 }
 
 main().catch((err) => {

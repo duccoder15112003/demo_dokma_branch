@@ -1,0 +1,123 @@
+/* Certifications & News & Contact Pages (Slides 22–24) */
+
+/* Certifications (Slide 22) */
+.cert-card__icon {
+  width: 36px;
+  height: 36px;
+}
+
+.cert-card__title {
+  font-size: var(--text-h3-size);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.cert-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  font-size: var(--text-small-size);
+  color: var(--color-text-secondary);
+}
+
+.cert-card__action {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: var(--text-small-size);
+  font-weight: 600;
+  color: var(--color-text-brand);
+}
+
+.cert-card[hidden],
+.news-card[hidden] {
+  display: none;
+}
+
+/* News (Slide 23) */
+.news-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-32);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .news-layout {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}
+
+.news-featured {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.news-side-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+}
+
+.news-side-item {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: var(--space-16);
+  align-items: center;
+}
+
+.news-card__meta {
+  font-size: var(--text-eyebrow-size);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-brand);
+}
+
+.news-card__title {
+  font-size: var(--text-h3-size);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.news-side-item .news-card__title {
+  font-size: var(--text-body-size);
+}
+
+/* Contact (Slide 24) */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-32);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .contact-grid {
+    grid-template-columns: minmax(0, 460px) 1fr;
+    gap: var(--space-64);
+  }
+}
+
+.contact-channels {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-12);
+}
+
+.contact-form-panel {
+  padding: var(--space-24);
+  background-color: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+}
+
+@media (min-width: 768px) {
+  .contact-form-panel {
+    padding: var(--space-32);
+  }
+}

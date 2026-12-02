@@ -83,4 +83,6 @@ if (broken.length > 0) {
   process.exit(1);
 }
 
-process.stdout.write(`Link check passed: ${checked} internal references across ${htmlFiles.length} HTML pages.\n`);
+process.stdout.write(
+  `Link check passed: ${checked} internal references across ${htmlFiles.length} HTML pages.\n`
+);

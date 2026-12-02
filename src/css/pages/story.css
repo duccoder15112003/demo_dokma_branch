@@ -1,0 +1,264 @@
+/* Story section layouts (Slides 6–15) */
+
+.story-chapter__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-32);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .story-chapter__grid {
+    grid-template-columns: minmax(0, 440px) 1fr;
+    gap: var(--space-64);
+  }
+}
+
+.story-chapter__visual {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.story-chapter__copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+}
+
+.story-chapter__signature {
+  font-size: var(--text-h3-size);
+  font-weight: 700;
+  color: var(--color-text-brand);
+}
+
+.story-quality-steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-12);
+}
+
+/* Mission 3 pillars (Slide 10) */
+.mission-pillar__caption {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-size: var(--text-ui-size);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+/* Vision Foundations + Journey (Slide 11) */
+.vision-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-32);
+  margin-top: var(--space-32);
+}
+
+@media (min-width: 1024px) {
+  .vision-split {
+    grid-template-columns: 1.35fr 1fr;
+    gap: var(--space-48);
+    align-items: start;
+  }
+}
+
+.vision-foundations {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+}
+
+@media (min-width: 640px) {
+  .vision-foundations {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.vision-foundation-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: var(--space-16);
+  text-align: center;
+  font-size: var(--text-ui-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-canvas);
+  border: 1px solid var(--color-border-warm);
+  border-radius: var(--radius-md);
+  transition: border-color var(--transition-fast);
+}
+
+.vision-foundation-card:hover {
+  border-color: var(--color-border-brand);
+  color: var(--color-text-brand);
+}
+
+.vision-journey {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.vision-journey__arrow {
+  color: var(--color-text-secondary);
+  font-weight: 600;
+}
+
+/* Pillar 1: 5-step process (Slide 12) */
+.process-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+}
+
+@media (min-width: 640px) {
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .process-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.process-step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding: var(--space-20);
+  background-color: var(--color-bg-tint-green);
+  border-radius: var(--radius-md);
+}
+
+.process-step__num {
+  font-size: var(--text-eyebrow-size);
+  font-weight: 700;
+  color: var(--color-text-brand);
+}
+
+.process-step__title {
+  font-size: var(--text-ui-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+/* Pillar 2: Factory Cards (Slide 13) */
+.factory-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-20);
+  padding: var(--space-20);
+  background-color: var(--color-bg-canvas);
+  border: 1px solid var(--color-border-warm);
+  border-radius: var(--radius-lg);
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .factory-card {
+    grid-template-columns: 190px 1fr;
+  }
+}
+
+.factory-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  margin-top: var(--space-12);
+}
+
+.factory-card__item {
+  font-size: var(--text-small-size);
+  color: var(--color-text-secondary);
+}
+
+.factory-card__val {
+  font-weight: 600;
+}
+
+/* Pillar 3: Partner Logo Grid (Slide 14) */
+.partner-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  min-height: 92px;
+  padding: var(--space-16);
+  text-align: center;
+  background-color: var(--color-bg-canvas);
+  border: 1px solid var(--color-border-warm);
+  border-radius: var(--radius-md);
+}
+
+.partner-tile__logo {
+  font-size: var(--text-caption-size);
+  color: var(--color-text-secondary);
+}
+
+.partner-tile__name {
+  font-size: var(--text-small-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+/* 5 Core Values Table-list (Slide 15) */
+.core-values-list {
+  border-top: 1px solid var(--color-border-default);
+}
+
+.core-value-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+  padding: var(--space-20) var(--space-12);
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.core-value-row:nth-child(even) {
+  background-color: var(--color-bg-subtle);
+}
+
+@media (min-width: 900px) {
+  .core-value-row {
+    grid-template-columns: 240px 320px 1fr;
+    gap: var(--space-32);
+    align-items: center;
+  }
+}
+
+.core-value-row__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.core-value-row__icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.core-value-row__title {
+  font-size: var(--text-h3-size);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.core-value-row__en {
+  font-size: var(--text-caption-size);
+  color: var(--color-text-secondary);
+}
+
+.core-value-row__statement {
+  font-size: var(--text-ui-size);
+  font-weight: 700;
+  color: var(--color-text-brand);
+}
