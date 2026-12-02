@@ -1,0 +1,38 @@
+/* Minimal Site Footer */
+
+.site-footer {
+  background-color: var(--color-bg-subtle);
+  border-top: 1px solid var(--color-border-default);
+  padding-block: var(--space-24);
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+@media (min-width: 768px) {
+  .site-footer__inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.site-footer__meta {
+  font-size: var(--text-caption-size);
+  color: var(--color-text-secondary);
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-16);
+  font-size: var(--text-caption-size);
+  color: var(--color-text-secondary);
+}
+
+.site-footer__link:hover {
+  color: var(--color-text-brand);
+}

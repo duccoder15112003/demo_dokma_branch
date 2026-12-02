@@ -1,0 +1,225 @@
+/* Cards and Media Placeholders (CLS-safe aspect ratios, Figma warm palette) */
+
+.media-placeholder {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-placeholder-sand);
+}
+
+.media-placeholder--lg {
+  border-radius: var(--radius-lg);
+}
+
+.media-placeholder--sand {
+  background: linear-gradient(135deg, var(--primitive-sand-200), #eadbc7);
+}
+
+.media-placeholder--mint {
+  background: linear-gradient(135deg, var(--primitive-green-200), #dceade);
+}
+
+.media-placeholder--peach {
+  background: linear-gradient(135deg, var(--primitive-peach-200), #f2ded6);
+}
+
+.media-placeholder--dark {
+  background: linear-gradient(135deg, #2d2d2a, #1f1f1d);
+  border: 1px solid var(--color-border-judoby);
+}
+
+/* Portrait-first ratios on mobile (Slide 25), desktop ratios on >= 768px */
+.media-placeholder--hero {
+  aspect-ratio: 4 / 3;
+}
+
+.media-placeholder--card {
+  aspect-ratio: 4 / 3;
+}
+
+.media-placeholder--square {
+  aspect-ratio: 1 / 1;
+}
+
+.media-placeholder--wide {
+  aspect-ratio: 16 / 9;
+}
+
+@media (min-width: 768px) {
+  .media-placeholder--hero {
+    aspect-ratio: 16 / 11;
+  }
+
+  .media-placeholder--card {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+.media-placeholder__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Stat item */
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.stat-card--boxed {
+  padding: var(--space-24);
+  background-color: var(--color-bg-canvas);
+  border: 1px solid var(--color-border-warm);
+  border-radius: var(--radius-md);
+}
+
+.stat-card__value {
+  font-size: var(--text-stat-size);
+  font-weight: 700;
+  line-height: var(--text-stat-lh);
+  letter-spacing: -0.02em;
+  color: var(--color-text-brand);
+}
+
+.stat-card__value.is-temp-value {
+  color: var(--color-text-temp-orange);
+}
+
+.stat-card__label {
+  font-size: var(--text-body-size);
+  color: var(--color-text-secondary);
+}
+
+/* Certification highlight box on Homepage */
+.cert-highlight {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  min-height: 76px;
+  padding: var(--space-16) var(--space-24);
+  background-color: var(--color-bg-surface);
+  border: 1.5px solid var(--color-border-brand);
+  border-radius: var(--radius-md);
+  transition: box-shadow var(--transition-fast);
+}
+
+.cert-highlight:hover {
+  box-shadow: var(--shadow-card);
+}
+
+.cert-highlight__icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.cert-highlight__title {
+  font-size: var(--text-ui-size);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.cert-highlight__link {
+  font-size: var(--text-small-size);
+  font-weight: 600;
+  color: var(--color-text-brand);
+}
+
+/* Category & Product Cards */
+.category-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.category-card__title {
+  font-size: var(--text-h3-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.category-card__desc {
+  font-size: var(--text-small-size);
+  color: var(--color-text-secondary);
+}
+
+.category-card__action {
+  font-size: var(--text-small-size);
+  font-weight: 600;
+  color: var(--color-text-brand);
+}
+
+/* Featured Collection Card on Homepage */
+.feature-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: var(--space-24);
+  padding: var(--space-24);
+  background-color: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+}
+
+@media (min-width: 640px) {
+  .feature-card {
+    grid-template-columns: 200px 1fr;
+  }
+}
+
+.feature-card__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-12);
+}
+
+/* Judoby Showcase Card on Homepage */
+.judoby-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--space-16);
+  padding: var(--space-32);
+  background-color: var(--color-bg-judoby);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-inverse);
+}
+
+@media (min-width: 768px) {
+  .judoby-card {
+    padding: var(--space-48) var(--space-32);
+  }
+}
+
+.judoby-card__wordmark {
+  font-size: 1.875rem;
+  font-weight: 300;
+  letter-spacing: 0.24em;
+  color: var(--color-text-judoby-gold);
+}
+
+.judoby-card__subtitle {
+  font-size: var(--text-body-size);
+  color: var(--color-text-judoby-muted);
+}
+
+/* Standard bordered card (Certifications, Partners, News) */
+.info-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  padding: var(--space-24);
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+}
+
+.info-card--warm {
+  background-color: var(--color-bg-canvas);
+  border-color: var(--color-border-warm);
+}

@@ -1,0 +1,82 @@
+<main id="main-content">
+  <section class="section" aria-labelledby="home-hero-title">
+    <div class="container home-hero__grid">
+      <div class="home-hero__copy">
+        <span class="eyebrow">{{heroEyebrow}}</span>
+        <h1 class="heading-hero" id="home-hero-title">{{heroTitle}}</h1>
+        <p class="text-lead">{{heroDescription}}</p>
+        <div class="home-hero__actions">
+          <a class="btn btn--primary" href="{{heroPrimaryHref}}">{{heroPrimaryLabel}}</a>
+          <a class="btn btn--outline" href="{{heroSecondaryHref}}">{{heroSecondaryLabel}}</a>
+        </div>
+      </div>
+      <div
+        class="media-placeholder media-placeholder--lg media-placeholder--sand media-placeholder--hero"
+        role="img"
+        aria-label="{{heroMediaAriaLabel}}"
+      ></div>
+    </div>
+  </section>
+
+  <section class="section section--compact section--subtle" aria-label="Quy mô và chứng nhận">
+    <div class="container home-stats__grid">
+      {{statsHtml}}
+      <a class="cert-highlight" href="{{certHref}}">
+        <svg class="cert-highlight__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" fill="#E7F1EA" stroke="#0D6E3B" stroke-width="1.5" />
+          <path
+            d="M10.5 16.5L14 20L21.5 12.5"
+            stroke="#0D6E3B"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <div>
+          <p class="cert-highlight__title">{{certTitle}}</p>
+          <p class="cert-highlight__link">{{certLinkLabel}}</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="home-products-heading">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="heading-h2" id="home-products-heading">{{productsHeading}}</h2>
+      </div>
+      <div class="grid grid--3">{{categoriesHtml}}</div>
+    </div>
+  </section>
+
+  <section class="section section--compact" aria-label="Bộ sưu tập mới và dòng cao cấp Judoby">
+    <div class="container grid grid--2">
+      <article class="feature-card">
+        <div
+          class="media-placeholder media-placeholder--peach media-placeholder--square"
+          role="img"
+          aria-label="Ảnh đại diện bộ sưu tập mới"
+        ></div>
+        <div class="feature-card__body">
+          <span class="eyebrow">{{collectionEyebrow}}</span>
+          <h2 class="heading-h2">{{collectionTitle}}</h2>
+          <a class="btn btn--outline" href="{{collectionHref}}">{{collectionCtaLabel}}</a>
+        </div>
+      </article>
+
+      <article class="judoby-card" data-theme="judoby">
+        <h2 class="judoby-card__wordmark">{{judobyWordmark}}</h2>
+        <p class="judoby-card__subtitle">{{judobySubtitle}}</p>
+        <a class="btn btn--dark-outline" href="{{judobyHref}}">{{judobyCtaLabel}}</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section--compact section--subtle" aria-label="5 giá trị cốt lõi">
+    <div class="container">
+      <ul class="values-strip">
+        {{coreValuesHtml}}
+      </ul>
+    </div>
+  </section>
+</main>

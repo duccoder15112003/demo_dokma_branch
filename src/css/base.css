@@ -1,0 +1,197 @@
+/* Base reset, Be Vietnam Pro typography, accessibility primitives */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family-base);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-lh);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-surface);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizelegibility;
+  padding-bottom: var(--mobile-bar-height);
+}
+
+@media (min-width: 768px) {
+  body {
+    padding-bottom: 0;
+  }
+}
+
+img,
+svg,
+picture {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+figure {
+  margin: 0;
+}
+
+/* Keyboard accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-border-brand);
+  outline-offset: 2px;
+}
+
+[data-theme="judoby"] :focus-visible {
+  outline-color: var(--color-text-judoby-gold);
+}
+
+.skip-link {
+  position: absolute;
+  top: -120px;
+  left: var(--space-16);
+  z-index: var(--z-modal);
+  padding: var(--space-12) var(--space-20);
+  background-color: var(--color-bg-brand);
+  color: var(--color-text-inverse);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: var(--space-16);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Typography utilities */
+.eyebrow {
+  display: inline-block;
+  font-size: var(--text-eyebrow-size);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-brand);
+}
+
+.heading-hero {
+  font-size: var(--text-hero-size);
+  font-weight: 700;
+  line-height: var(--text-hero-lh);
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+.heading-h1 {
+  font-size: var(--text-h1-size);
+  font-weight: 700;
+  line-height: var(--text-h1-lh);
+  letter-spacing: -0.015em;
+  color: var(--color-text-primary);
+}
+
+.heading-h2 {
+  font-size: var(--text-h2-size);
+  font-weight: 700;
+  line-height: var(--text-h2-lh);
+  letter-spacing: -0.01em;
+  color: var(--color-text-primary);
+}
+
+.heading-h3 {
+  font-size: var(--text-h3-size);
+  font-weight: 600;
+  line-height: var(--text-h3-lh);
+  color: var(--color-text-primary);
+}
+
+.text-lead {
+  font-size: var(--text-lead-size);
+  line-height: var(--text-lead-lh);
+  color: var(--color-text-secondary);
+  max-width: 68ch;
+}
+
+.text-body {
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-lh);
+  color: var(--color-text-secondary);
+  max-width: 72ch;
+}
+
+.text-small {
+  font-size: var(--text-small-size);
+  line-height: var(--text-small-lh);
+  color: var(--color-text-secondary);
+}
+
+.text-caption {
+  font-size: var(--text-caption-size);
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+}
+
+/* Preserves provisional orange figures pending Dokma confirmation */
+.is-temp-value {
+  color: var(--color-text-temp-orange);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+  }
+}

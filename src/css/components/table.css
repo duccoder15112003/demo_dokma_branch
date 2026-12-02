@@ -1,0 +1,47 @@
+/* Responsive Data Table (Distribution Network - Slide 14) */
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-surface);
+}
+
+.data-table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-small-size);
+}
+
+.data-table__head {
+  background-color: var(--color-bg-tint-green);
+}
+
+.data-table__th {
+  padding: var(--space-16) var(--space-20);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.data-table__row {
+  border-top: 1px solid var(--color-border-default);
+}
+
+.data-table__row:nth-child(even) {
+  background-color: var(--color-bg-canvas);
+}
+
+.data-table__td {
+  padding: var(--space-16) var(--space-20);
+  color: var(--color-text-secondary);
+}
+
+.data-table__empty {
+  padding: var(--space-24);
+  text-align: center;
+  color: var(--color-text-secondary);
+}

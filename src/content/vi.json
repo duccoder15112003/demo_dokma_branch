@@ -1,0 +1,85 @@
+{
+  "locale": "vi",
+  "baseUrl": "https://dokma.vn",
+  "site": {
+    "name": "Dokma",
+    "brandTagline": "DOKMA – CHÀO BÉ YÊU",
+    "skipToContent": "Bỏ qua đến nội dung chính",
+    "navLabel": "Điều hướng chính",
+    "mobileNavLabel": "Điều hướng trên điện thoại",
+    "langSwitcherLabel": "Chọn ngôn ngữ",
+    "langComingSoon": "Sắp ra mắt",
+    "menuToggleLabel": "Mở hoặc đóng danh mục",
+    "contactLabel": "Liên hệ",
+    "contactHref": "/lien-he/",
+    "ctaAriaLabel": "Lời mời liên hệ với Dokma",
+    "ctaButtonLabel": "Liên hệ với Dokma",
+    "footerCopyright": "© Dokma · Thương hiệu mẹ và bé Việt Nam",
+    "footerNavLabel": "Liên kết chân trang",
+    "mobileBarLabel": "Thanh liên hệ nhanh",
+    "mobileBarZalo": "Zalo",
+    "mobileBarCall": "Gọi",
+    "mobileBarContact": "Liên hệ",
+    "zaloHref": "/lien-he/#kenh-lien-he",
+    "phoneHref": "/lien-he/#van-phong"
+  },
+  "nav": [
+    { "key": "story", "label": "Câu chuyện", "href": "/cau-chuyen/" },
+    { "key": "products", "label": "Sản phẩm", "href": "/san-pham/" },
+    { "key": "collections", "label": "Bộ sưu tập", "href": "/bo-suu-tap/" },
+    { "key": "judoby", "label": "Judoby", "href": "/judoby/" },
+    { "key": "certifications", "label": "Chứng nhận", "href": "/chung-nhan/" },
+    { "key": "news", "label": "Tin tức", "href": "/tin-tuc/" }
+  ],
+  "home": {
+    "metaTitle": "Dokma — Chất lượng tạo dựng niềm tin | Thương hiệu mẹ và bé Việt Nam",
+    "metaDescription": "Thương hiệu mẹ và bé Việt Nam, lấy chất lượng làm nền tảng và sự tin cậy làm giá trị lâu dài.",
+    "hero": {
+      "eyebrow": "DOKMA – CHÀO BÉ YÊU",
+      "title": "Chất lượng tạo dựng niềm tin",
+      "description": "Thương hiệu mẹ và bé Việt Nam, lấy chất lượng làm nền tảng và sự tin cậy làm giá trị lâu dài.",
+      "primaryCta": { "label": "Câu chuyện Dokma", "href": "/cau-chuyen/" },
+      "secondaryCta": { "label": "Xem sản phẩm", "href": "/san-pham/" },
+      "mediaAriaLabel": "Ảnh thật của Dokma: mẹ và bé, tông sáng, tự nhiên, ấm áp"
+    },
+    "stats": [
+      { "value": "10+ năm", "label": "trong ngành mẹ và bé" },
+      { "value": "3 ngành hàng", "label": "thời trang bé, đồ lót, phụ kiện" },
+      { "value": "Đông Nam Á", "label": "thị trường đã có mặt" }
+    ],
+    "certificationBox": {
+      "title": "Chứng nhận quốc tế",
+      "linkLabel": "Xem chứng nhận →",
+      "href": "/chung-nhan/"
+    },
+    "products": {
+      "heading": "Sản phẩm của Dokma",
+      "items": [
+        { "title": "Thời trang bé", "tone": "mint", "href": "/san-pham/thoi-trang-be/" },
+        { "title": "Đồ lót mẹ & bé", "tone": "peach", "href": "/san-pham/" },
+        { "title": "Phụ kiện", "tone": "sand", "href": "/san-pham/" }
+      ]
+    },
+    "collection": {
+      "eyebrow": "BỘ SƯU TẬP MỚI",
+      "title": "[Tên bộ sưu tập]",
+      "ctaLabel": "Xem bộ sưu tập",
+      "href": "/bo-suu-tap/",
+      "tone": "peach"
+    },
+    "judoby": {
+      "wordmark": "JUDOBY",
+      "subtitle": "Dòng sản phẩm cao cấp của Dokma",
+      "ctaLabel": "Khám phá Judoby",
+      "href": "/judoby/"
+    },
+    "coreValues": ["Tận tâm", "Chất lượng", "Uy tín", "Đổi mới", "Bền vững"]
+  },
+  "styleguide": {
+    "metaTitle": "Styleguide nội bộ — Dokma Design System",
+    "metaDescription": "Trang nội bộ kiểm tra hệ thống token, typography và component dùng chung của website dokma.vn.",
+    "eyebrow": "NỘI BỘ · DESIGN SYSTEM",
+    "title": "Dokma UI Styleguide",
+    "description": "Đối chiếu trực tiếp token, typography (Be Vietnam Pro) và bộ component từ file Figma qDiYGWeISJGnFf7fL6OtpA. Trang này chỉ dùng nội bộ và luôn gắn noindex."
+  }
+}
